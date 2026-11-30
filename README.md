@@ -26,20 +26,16 @@ Wir freuen uns darauf, Dich bei zukünftigen Events wieder begrüßen zu dürfen
 
 
 ## Nächster Vortrag
-**24.11.2026** - Quantum Technology Session (organised by hqic) / Uwe Resas (General Manager - QuBalt): Cyber Resilience for Spacecraft
+- **01.12.2026** - Laura Tönnsen (Senior AI Managerin - ARIC): KI, der Arbeitsmarkt und Future Skills
 
-Cyber resilience for spacecraft is built on secure updates and cryptographic agility. Yet once a spacecraft is in orbit, there is no reliable way to replace a compromised cryptographic algorithm: the update channel itself may depend on the broken cryptography. This talk presents approaches to achieving cryptographic agility, enabling secure post-launch updates of cryptography and mission-critical on-board software.
+Künstliche Intelligenz verändert gerade, wie wir arbeiten. Sprachmodelle schreiben Texte, werten Daten aus und unterstützen bei Programmierung, Kundenkontakt und Planung. Das wirft Fragen auf: Welche Tätigkeiten werden automatisiert, welche bleiben menschlich, und welche neuen Berufe entstehen?
 
 ## Weitere geplante Vorträge
 
-### November 2026
-- **26.11.2026** - Valerie Bohn (Doktorandin der Philosophie - Universität Göttingen): Die Illusion der bewussten Maschine – Warum KI weniger menschlich sein sollte
-
 ### Dezember 2026
-- **01.12.2026** - Laura Tönnsen (Senior AI Managerin - ARIC): KI, der Arbeitsmarkt und Future Skills
 - **03.12.2026** - Mansoor Koshan (Gründer und CEO von Legal Cognition): 50 Jahre juristische KI - Geschichte und Ausblick
 - **08.12.2026** - Quantum Technology Session (organised by hqic)/ Dr. Mira Wolf-Bauwens (Head of Initiatives Development, GESDA & Senior Strategic Advisor Governance and Responsible Compute, OQI): Why the Era of Quantum Utility must be the Era of Responsible Quantum -- in English
-- **10.12.2026** - ARIC: tbd
+- **10.12.2026** - ARIC: Lokale KI
 - **17.12.2026** - ARIC und hqic Recap 2026
 
 ### ☃️ Winterpause ☃️
@@ -58,6 +54,8 @@ Euer ARIC Brown Bag Team
 
 ## Bisherige Vorträge
 ### 2026
+- 26.11.2026 - Valerie Bohn (Doktorandin der Philosophie - Universität Göttingen): Die Illusion der bewussten Maschine – Warum KI weniger menschlich sein sollte
+- 24.11.2026 - Quantum Technology Session (organised by hqic) / Uwe Resas (General Manager - QuBalt): Cyber Resilience for Spacecraft
 - 19.11.2026 - Gabriele Salvo (CTO - Colchix): The Deployer Stack - OpenTelemetry, Immutable Audit Trails, and Drift Detection for Enterprise AI
 - 17.11.2026 - Dr. Koen Sponselee (Hamburg Quantum Innovation Capital (HQIC)): Quantencomputer und die Zukunft der Verschlüsselung
 - 12.11.2026 - Werner Bogula (Head of AI - PINKTUM): Resilienz und Europäische KI
