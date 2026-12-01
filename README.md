@@ -26,7 +26,7 @@ Wir freuen uns darauf, Dich bei zukünftigen Events wieder begrüßen zu dürfen
 
 
 ## Nächster Vortrag
-- **03.12.2026** - Mansoor Koshan (Gründer und CEO von Legal Cognition): 50 Jahre juristische KI - Geschichte und Ausblick
+**03.12.2026** - Mansoor Koshan (Gründer und CEO von Legal Cognition): 50 Jahre juristische KI - Geschichte und Ausblick
 
 Der Vortrag zeichnet die Entwicklung juristischer KI von frühen regel- und fallbasierten Ansätzen bis zu heutigen KI-Agenten nach. Am Beispiel von Legal Cognition zeigt er, wie KI juristische Recherche, Dokumentenarbeit und die Beobachtung rechtlicher Entwicklungen unterstützen kann. Abschließend geht es darum, welche Aufgaben künftig an KI-Agenten delegiert werden könnten und wie sich dadurch die juristische Arbeit verändert.
 
