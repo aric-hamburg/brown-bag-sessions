@@ -36,7 +36,7 @@ Der Vortrag zeichnet die Entwicklung juristischer KI von frühen regel- und fall
 - **08.12.2026** - Quantum Technology Session (organised by hqic)/ Dr. Mira Wolf-Bauwens (Head of Initiatives Development, GESDA & Senior Strategic Advisor Governance and Responsible Compute, OQI): Why the Era of Quantum Utility must be the Era of Responsible Quantum -- in English
 - **10.12.2026** - Amar Bolkan (Machine Learning Engineer - ARIC): LLM Inferenz - Was passiert hinter den Kulissen?
 - **15.12.2026** - tbd
-- **17.12.2026** - ARIC und hqic Recap 2026
+- **17.12.2026** - Marina Tcharnetsky (CBDO, ARIC) & Anselm Fehnker (Head of AI, ARIC): KI-Jahresrückblick 
 
 ### ☃️ Winterpause ☃️
 Liebe Brown Bagger,
