@@ -26,14 +26,13 @@ Wir freuen uns darauf, Dich bei zukünftigen Events wieder begrüßen zu dürfen
 
 
 ## Nächster Vortrag
-**03.12.2026** - Mansoor Koshan (Gründer und CEO von Legal Cognition): 50 Jahre juristische KI - Geschichte und Ausblick
+**08.12.2026** - Quantum Technology Session (organised by hqic)/ Dr. Mira Wolf-Bauwens (Head of Initiatives Development, GESDA & Senior Strategic Advisor Governance and Responsible Compute, OQI): Why the Era of Quantum Utility must be the Era of Responsible Quantum -- in English
 
-Der Vortrag zeichnet die Entwicklung juristischer KI von frühen regel- und fallbasierten Ansätzen bis zu heutigen KI-Agenten nach. Am Beispiel von Legal Cognition zeigt er, wie KI juristische Recherche, Dokumentenarbeit und die Beobachtung rechtlicher Entwicklungen unterstützen kann. Abschließend geht es darum, welche Aufgaben künftig an KI-Agenten delegiert werden könnten und wie sich dadurch die juristische Arbeit verändert.
+As we are entering the realm of useful quantum computing applications we must ask: how do we ensure we use this technology responsibly? What would that even mean? In this talk, I will address these questions and discuss the concrete case of the Open Quantum Institute, where quantum applications are developed for the Sustainable Development Goals. 
 
 ## Weitere geplante Vorträge
 
 ### Dezember 2026
-- **08.12.2026** - Quantum Technology Session (organised by hqic)/ Dr. Mira Wolf-Bauwens (Head of Initiatives Development, GESDA & Senior Strategic Advisor Governance and Responsible Compute, OQI): Why the Era of Quantum Utility must be the Era of Responsible Quantum -- in English
 - **10.12.2026** - Amar Bolkan (Machine Learning Engineer - ARIC): LLM Inferenz - Was passiert hinter den Kulissen?
 - **15.12.2026** - tbd
 - **17.12.2026** - Marina Tcharnetsky (CBDO, ARIC) & Anselm Fehnker (Head of AI, ARIC): KI-Jahresrückblick 
@@ -54,6 +53,7 @@ Euer ARIC Brown Bag Team
 
 ## Bisherige Vorträge
 ### 2026
+- 03.12.2026 - Mansoor Koshan (Gründer und CEO von Legal Cognition): 50 Jahre juristische KI - Geschichte und Ausblick
 - 01.12.2026 - Laura Tönnsen (Senior AI Managerin - ARIC): KI, der Arbeitsmarkt und Future Skills
 - 26.11.2026 - Valerie Bohn (Doktorandin der Philosophie - Universität Göttingen): Die Illusion der bewussten Maschine – Warum KI weniger menschlich sein sollte
 - 24.11.2026 - Quantum Technology Session (organised by hqic) / Uwe Resas (General Manager - QuBalt): Cyber Resilience for Spacecraft
