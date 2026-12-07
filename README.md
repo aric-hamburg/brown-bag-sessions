@@ -33,7 +33,7 @@ As we are entering the realm of useful quantum computing applications we must as
 ## Weitere geplante Vorträge
 
 ### Dezember 2026
-- **10.12.2026** - Amar Bolkan (Machine Learning Engineer - ARIC): LLM Inferenz - Was passiert hinter den Kulissen?
+- **10.12.2026** - muss krankheitsbedingt ausfallen
 - **15.12.2026** - tbd
 - **17.12.2026** - Marina Tcharnetsky (CBDO, ARIC) & Anselm Fehnker (Head of AI, ARIC): KI-Jahresrückblick 
 
