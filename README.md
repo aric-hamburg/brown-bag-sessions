@@ -34,8 +34,8 @@ As we are entering the realm of useful quantum computing applications we must as
 
 ### Dezember 2026
 - **10.12.2026** - muss krankheitsbedingt ausfallen
-- **15.12.2026** - tbd
-- **17.12.2026** - Marina Tcharnetsky (CBDO, ARIC) & Anselm Fehnker (Head of AI, ARIC): KI-Jahresrückblick 
+- **15.12.2026** - muss ausfallen
+- **17.12.2026** - Marina Tcharnetsky (CBDO - ARIC) & Anselm Fehnker (Head of AI - ARIC): KI-Jahresrückblick 
 
 ### ☃️ Winterpause ☃️
 Liebe Brown Bagger,
