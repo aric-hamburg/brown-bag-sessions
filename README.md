@@ -32,9 +32,6 @@ Wir freuen uns darauf, Dich bei zukünftigen Events wieder begrüßen zu dürfen
 
 ## Weitere geplante Vorträge
 
-### Dezember 2026
-
-
 ### ☃️ Winterpause ☃️
 Liebe Brown Bagger,
 
@@ -48,6 +45,10 @@ Wir wünschen euch erholsame Feiertage und einen guten Rutsch ins neue Jahr! Wir
 Bis bald,
 Euer ARIC Brown Bag Team
 
+### Januar 2027
+- **12.01.2027** - Dr. Jasmin Kermanchi (Senior Researcher am Institut für Medien und Kommunikation der Universität Hamburg & Leiterin des DFG-Forschungsprojekts "AI-Generated Documentaries"): Generative KI in dokumentarischen Filmen
+- **14.01.2027** - Lena Harnisch (55BirchStreet, navar.ai und AI Curious Collective): "Don't ask me, ask my AI twin“ - Zusammenarbeit der Zukunft
+- **28.01.2027** - Paul Baumgarten (Geschäftsführer und Mitgründer von 2B innovative): „Mach keine Fehler"? KI-Halluzinationen richtig managen
 
 ## Bisherige Vorträge
 ### 2026
