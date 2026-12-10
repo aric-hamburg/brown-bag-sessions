@@ -26,9 +26,9 @@ Wir freuen uns darauf, Dich bei zukünftigen Events wieder begrüßen zu dürfen
 
 
 ## Nächster Vortrag
-**17.12.2026** - Marina Tcharnetsky (CBDO - ARIC) & Anselm Fehnker (Head of AI - ARIC): KI-Jahresrückblick 
+**17.12.2026** - Marina Tcharnetsky (CBDO - ARIC) & Anselm Fehnker (Head of AI - ARIC): KI-Jahresrückblick 2026 und Ausblick 2027
 
-
+In der Brown-Bag-Session blicken Marina Tcharnetsky (Chief Business Development Officer) und Anselm Fehnker (Head of AI) aus unserem ARIC-Team gemeinsam auf das ereignisreiche KI-Jahr 2026 zurück. Sie beleuchten die wichtigsten Entwicklungen, angefangen bei neuen Fähigkeiten der Sprachmodelle, über Cybersicherheit bis hin zur Physical AI. Anschließend wagen sie einen Ausblick auf die Themen, die 2027 im Bereich der künstlichen Intelligenz relevant werden.
 
 ## Weitere geplante Vorträge
 
