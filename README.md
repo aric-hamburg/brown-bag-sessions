@@ -36,7 +36,7 @@ In der Brown-Bag-Session blickt Anselm Fehnker (Head of AI) aus unserem ARIC-Tea
 Liebe Brown Bagger,
 
 nach unserer letzten Session für dieses Jahr, am 17.12.2026 gehen wir in die Winterpause. 
-Unsere nächste Session findet dann ab dem 12.01.2027 wieder wie gewohnt jeden Dienstag und Donnerstag von 12:00 bis 12:30 Uhr statt.
+Unsere Sessions finden dann ab dem 12.01.2027 wieder wie gewohnt jeden Dienstag und Donnerstag von 12:00 bis 12:30 Uhr statt.
 
 Ein großes Dankeschön, dass ihr auch in diesem Jahr dabei wart! Eure Teilnahme und eure Fragen machen die Brown Bag Sessions erst zu dem, was sie sind.
 
