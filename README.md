@@ -24,15 +24,7 @@ Dieses Format wird im Rahmen des EDIH Hamburg (https://www.linkedin.com/company/
 Deine Rückmeldungen sind für uns sehr wertvoll und tragen dazu bei, dass wir unsere Veranstaltungen stetig verbessern können. Vielen Dank im Voraus für Deine Unterstützung! 
 Wir freuen uns darauf, Dich bei zukünftigen Events wieder begrüßen zu dürfen.
 
-
-## Nächster Vortrag
-**17.12.2026** - Anselm Fehnker (Head of AI - ARIC): KI-Jahresrückblick 2026 und Ausblick 2027
-
-In der Brown-Bag-Session blickt Anselm Fehnker (Head of AI) aus unserem ARIC-Team auf das ereignisreiche KI-Jahr 2026 zurück. Er beleuchtet die wichtigsten Entwicklungen, angefangen bei neuen Fähigkeiten der Sprachmodelle, über Cybersicherheit bis hin zur Physical AI. Anschließend wagt er einen Ausblick auf die Themen, die 2027 im Bereich der künstlichen Intelligenz relevant werden.
-
-## Weitere geplante Vorträge
-
-### ☃️ Winterpause ☃️
+## ☃️ Winterpause ☃️
 Liebe Brown Bagger,
 
 nach unserer letzten Session für dieses Jahr, am 17.12.2026 gehen wir in die Winterpause. 
@@ -45,8 +37,14 @@ Wir wünschen euch erholsame Feiertage und einen guten Rutsch ins neue Jahr! Wir
 Bis bald,
 Euer ARIC Brown Bag Team
 
+## Nächster Vortrag
+**12.01.2027** - Dr. Jasmin Kermanchi (Senior Researcher am Institut für Medien und Kommunikation der Universität Hamburg & Leiterin des DFG-Forschungsprojekts "AI-Generated Documentaries"): Generative KI in dokumentarischen Filmen
+
+Immer mehr Dokumentarfilme nutzen KI-generierte Stimmen, Bilder und Sequenzen. Der Vortrag behandelt, welche neuen Möglichkeiten generative KI für die Auseinandersetzung mit Wirklichkeit eröffnet. Im Fokus stehen anhand medienwissenschaftlicher Fallstudien die Interdependenz von Ethik und Ästhetik und die vertrauensbildenden Praktiken, mit denen Dokumentarfilmschaffende auf die wachsende Publikumsverunsicherung durch echt wirkende KI-Videos im Web reagieren. Der Vortrag ist Teil des DFG-geförderten Forschungsprojekts "AI-Generated Documentaries. Theorie, Praxis und Ethik künstlicher Intelligenz im Dokumentarischen" (2026-2029).
+
+## Weitere geplante Vorträge
+
 ### Januar 2027
-- **12.01.2027** - Dr. Jasmin Kermanchi (Senior Researcher am Institut für Medien und Kommunikation der Universität Hamburg & Leiterin des DFG-Forschungsprojekts "AI-Generated Documentaries"): Generative KI in dokumentarischen Filmen
 - **14.01.2027** - Lena Harnisch (55BirchStreet, navar.ai und AI Curious Collective): "Don't ask me, ask my AI twin“ - Zusammenarbeit der Zukunft
 - **19.01.2027** - Lukas Lange (Gründer und Geschäftsführer - nordnung.ai): Autonomer IT-Betrieb. Volle Kontrolle.
 - **26.01.2027** - Quantum Technology Session (organised by hqic)/ Dr. Mhaned Oubounyt (Research Group Leader, Institute for Computational Systems Biomedicine - Universität Hamburg): Quantum Computing Meets Network Biology -- in English
@@ -54,6 +52,7 @@ Euer ARIC Brown Bag Team
 
 ## Bisherige Vorträge
 ### 2026
+- 17.12.2026 - Anselm Fehnker (Head of AI - ARIC): KI-Jahresrückblick 2026 und Ausblick 2027
 - 15.12.2026 - musste ausfallen
 - 10.12.2026 - musste krankheitsbedingt ausfallen
 - 08.12.2026 - Quantum Technology Session (organised by hqic)/ Dr. Mira Wolf-Bauwens (Head of Initiatives Development, GESDA & Senior Strategic Advisor Governance and Responsible Compute, OQI): Why the Era of Quantum Utility must be the Era of Responsible Quantum -- in English
